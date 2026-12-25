@@ -423,7 +423,7 @@
                 <a href="#vision-pillars" class="px-6 py-3 bg-white text-purpleDeep hover:bg-cyanLight text-xs sm:text-sm font-bold tracking-wide shadow-md transition-colors">
                     理念・ビジョンを見る
                 </a>
-                <a href="#contact" onclick="selectInquiryType('スポンサー・協賛について')" class="px-6 py-3 bg-cyanMain hover:bg-cyanDark text-white border border-white/30 text-xs sm:text-sm font-bold tracking-wide shadow-md transition-colors">
+                <a href="#contact" class="px-6 py-3 bg-cyanMain hover:bg-cyanDark text-white border border-white/30 text-xs sm:text-sm font-bold tracking-wide shadow-md transition-colors">
                     協賛・お問い合わせ
                 </a>
             </div>
@@ -559,7 +559,7 @@
                         <a href="#events-achievements" class="px-5 py-2.5 bg-purpleDeep hover:bg-purpleHover text-white text-xs font-bold transition-colors">
                             イベント・実績を見る
                         </a>
-                        <a href="#contact" onclick="selectInquiryType('運営メンバー応募')" class="px-5 py-2.5 bg-white border border-cyanMain text-cyanDark hover:bg-cyanMain hover:text-white text-xs font-bold transition-colors">
+                        <a href="#contact" class="px-5 py-2.5 bg-white border border-cyanMain text-cyanDark hover:bg-cyanMain hover:text-white text-xs font-bold transition-colors">
                             運営メンバーに応募する
                         </a>
                     </div>
@@ -603,7 +603,7 @@
                         >
                             準備状況の詳細を見る
                         </button>
-                        <a href="#contact" onclick="selectInquiryType('イベント参加・その他')" class="text-xs font-bold text-purpleDeep hover:text-cyanDark underline">
+                        <a href="#contact" class="text-xs font-bold text-purpleDeep hover:text-cyanDark underline">
                             案内を希望する &raquo;
                         </a>
                     </div>
@@ -623,7 +623,7 @@
                     </div>
                     <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-borderGray text-xs text-textMuted">
                         <span>掲載予定：企画レポート・協賛事例・登壇記録</span>
-                        <a href="#contact" onclick="selectInquiryType('スポンサー・協賛について')" class="font-bold text-purpleDeep hover:text-cyanDark underline">
+                        <a href="#contact" class="font-bold text-purpleDeep hover:text-cyanDark underline">
                             協賛・連携のご相談 &raquo;
                         </a>
                     </div>
@@ -667,14 +667,14 @@
         <div class="reveal max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col lg:flex-row items-stretch justify-between gap-6">
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 w-full lg:w-3/4">
-                    <a href="#contact" onclick="selectInquiryType('運営メンバー応募')" class="banner-shine hover-lift-card bg-cyanMain hover:bg-cyanDark text-white px-5 py-4 flex items-center justify-between shadow-sm">
+                    <a href="#contact" class="banner-shine hover-lift-card bg-cyanMain hover:bg-cyanDark text-white px-5 py-4 flex items-center justify-between shadow-sm">
                         <div>
                             <span class="block text-sm font-bold">運営メンバー募集</span>
                             <span class="block font-en text-[10px] tracking-widest opacity-85 mt-0.5">RECRUIT</span>
                         </div>
                         <span class="text-white/80 text-lg">&raquo;</span>
                     </a>
-                    <a href="#contact" onclick="selectInquiryType('スポンサー・協賛について')" class="banner-shine hover-lift-card bg-cyanMain hover:bg-cyanDark text-white px-5 py-4 flex items-center justify-between shadow-sm">
+                    <a href="#contact" class="banner-shine hover-lift-card bg-cyanMain hover:bg-cyanDark text-white px-5 py-4 flex items-center justify-between shadow-sm">
                         <div>
                             <span class="block text-sm font-bold">スポンサー・協賛企業募集</span>
                             <span class="block font-en text-[10px] tracking-widest opacity-85 mt-0.5">SPONSORS</span>
@@ -699,7 +699,7 @@
                     <p class="text-[11px] text-textMuted leading-snug mt-1 mb-2">
                         協賛企業様を募集中です。<br>決まり次第こちらに掲載いたします。
                     </p>
-                    <a href="#contact" onclick="selectInquiryType('スポンサー・協賛について')" class="text-[11px] font-bold text-cyanDark hover:text-purpleDeep underline transition-colors">
+                    <a href="#contact" class="text-[11px] font-bold text-cyanDark hover:text-purpleDeep underline transition-colors">
                         協賛のご相談はこちら &raquo;
                     </a>
                 </div>
@@ -707,91 +707,32 @@
         </div>
     </section>
 
-    <!-- 8. お問い合わせフォームセクション（安全・確実なGoogleフォーム＋mailto連携） -->
+    <!-- 8. お問い合わせフォームセクション -->
     <section id="contact" class="py-16 sm:py-20 bg-white">
         <div class="reveal max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-10">
                 <h2 class="font-en text-2xl sm:text-3xl font-extrabold text-purpleDeep tracking-wide mb-2">CONTACT</h2>
                 <p class="text-sm font-bold text-textMain mb-2">お問い合わせフォーム</p>
                 <p class="text-xs sm:text-sm text-textMuted">
-                    スポンサー・協賛のご相談、運営メンバーへの応募、取材やイベントに関するお問い合わせはこちらからご連絡ください。
+                    スポンサー・協賛のご相談、運営メンバーへの応募、取材やイベントに関するお問い合わせはこちらからお送りください。
                 </p>
             </div>
 
-            <form id="contact-form" class="bg-bgSub border border-borderGray p-6 sm:p-10 space-y-5">
-                <div>
-                    <label for="inquiry-type" class="block text-xs font-bold text-textMain mb-2">
-                        お問い合わせ種別 <span class="text-red-500">*</span>
-                    </label>
-                    <select id="inquiry-type" name="inquiry-type" required class="w-full px-4 py-3 bg-white border border-borderGray text-sm text-textMain focus:outline-none focus:border-cyanMain">
-                        <option value="スポンサー・協賛について">スポンサー・協賛について</option>
-                        <option value="運営メンバー応募">運営メンバー応募</option>
-                        <option value="イベント参加・その他">イベント参加・その他</option>
-                    </select>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                    <div>
-                        <label for="name" class="block text-xs font-bold text-textMain mb-2">
-                            お名前・団体/企業名 <span class="text-red-500">*</span>
-                        </label>
-                        <input type="text" id="name" name="name" required placeholder="山田 太郎 / 株式会社〇〇" class="w-full px-4 py-3 bg-white border border-borderGray text-sm text-textMain focus:outline-none focus:border-cyanMain">
-                    </div>
-                    <div>
-                        <label for="email" class="block text-xs font-bold text-textMain mb-2">
-                            メールアドレス <span class="text-red-500">*</span>
-                        </label>
-                        <input type="email" id="email" name="email" required placeholder="example@gmail.com" class="w-full px-4 py-3 bg-white border border-borderGray text-sm text-textMain focus:outline-none focus:border-cyanMain">
-                    </div>
-                </div>
-
-                <div>
-                    <label for="message" class="block text-xs font-bold text-textMain mb-2">
-                        メッセージ内容 <span class="text-red-500">*</span>
-                    </label>
-                    <textarea id="message" name="message" rows="5" required placeholder="ご相談内容やご用件をご記入ください。" class="w-full px-4 py-3 bg-white border border-borderGray text-sm text-textMain focus:outline-none focus:border-cyanMain resize-none"></textarea>
-                </div>
-
-                <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
-                    <button id="contact-submit-btn" type="submit" class="w-full sm:w-64 py-3.5 bg-purpleDeep hover:bg-purpleHover text-white font-bold text-sm tracking-widest transition-colors shadow-sm flex items-center justify-center gap-2 cursor-pointer">
-                        <span>内容を確認して送信</span>
-                    </button>
-                    <button id="google-form-btn" type="button" onclick="openGoogleForm()" class="w-full sm:w-64 py-3.5 bg-white hover:bg-cyanLight text-purpleDeep border border-purpleDeep font-bold text-sm tracking-wide transition-colors flex items-center justify-center gap-2 cursor-pointer">
-                        <i class="fa-brands fa-google text-cyanMain"></i>
-                        <span>Googleフォームで回答する</span>
-                    </button>
-                </div>
-
-                <!-- Googleフォーム未設定時の案内メッセージ -->
-                <div id="google-form-notice" class="hidden mt-3 p-3 bg-white border border-cyanMain/60 text-xs text-textMain text-center">
-                    現在GoogleフォームのURLが未設定です。コード内の <code class="bg-bgSub px-1.5 py-0.5 font-mono text-purpleDeep">GOOGLE_FORM_URL</code> にフォームURLを設定するか、<button type="button" onclick="copyEmailOnly()" class="text-cyanDark font-bold underline cursor-pointer">creiu.group@gmail.com</button> まで直接ご連絡ください。
-                </div>
-            </form>
-
-            <!-- 確認・送信案内パネル（外部fetchを一切行わないためエラーやフリーズが起きない） -->
-            <div id="form-success" class="hidden mt-6 p-8 bg-cyanLight border border-cyanMain text-center space-y-4">
-                <i class="fa-solid fa-circle-check text-3xl text-cyanMain"></i>
-                <div>
-                    <h3 class="text-base font-bold text-purpleDeep mb-1">お問い合わせ内容を確認しました</h3>
-                    <p class="text-xs sm:text-sm text-textMain leading-relaxed">
-                        下のボタンを押すと、入力内容を反映した状態でメールソフトが起動します。<br>
-                        宛先：<span class="font-en font-bold text-purpleDeep">creiu.group@gmail.com</span>
-                    </p>
-                </div>
-                <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
-                    <a id="mailto-launch-btn" href="mailto:creiu.group@gmail.com" class="inline-flex items-center gap-2 px-6 py-3 bg-purpleDeep hover:bg-purpleHover text-white font-bold text-xs sm:text-sm transition-colors shadow-sm">
-                        <i class="fa-regular fa-envelope"></i>
-                        <span>メールソフトを開いて送信する</span>
-                    </a>
-                    <button type="button" onclick="copyEmailOnly()" class="inline-flex items-center gap-2 px-5 py-3 bg-white hover:bg-bgSub text-purpleDeep border border-purpleDeep font-bold text-xs sm:text-sm transition-colors cursor-pointer">
-                        <i class="fa-regular fa-copy"></i>
-                        <span>メールアドレスをコピー</span>
-                    </button>
-                    <button type="button" onclick="resetContactForm()" class="inline-flex items-center gap-2 px-4 py-3 text-xs font-bold text-textMuted hover:text-purpleDeep underline cursor-pointer">
-                        フォームを修正する
-                    </button>
-                </div>
+            <div class="bg-bgSub border border-borderGray p-2 sm:p-4">
+                <iframe
+                    src="https://docs.google.com/forms/d/e/1FAIpQLSfxuasWzaYHVkHJIHj82xO0tN9QeNtUwLwthfn6KAGmgE9Tug/viewform?embedded=true"
+                    title="CReIU お問い合わせフォーム"
+                    class="w-full bg-white"
+                    height="1200"
+                    loading="lazy"
+                >読み込めない場合は<a href="https://docs.google.com/forms/d/e/1FAIpQLSfxuasWzaYHVkHJIHj82xO0tN9QeNtUwLwthfn6KAGmgE9Tug/viewform" target="_blank" rel="noopener noreferrer">Googleフォームを開いてください</a>。</iframe>
             </div>
+            <p class="mt-4 text-center text-xs text-textMuted">
+                フォームが表示されない場合は
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfxuasWzaYHVkHJIHj82xO0tN9QeNtUwLwthfn6KAGmgE9Tug/viewform" target="_blank" rel="noopener noreferrer" class="font-bold text-cyanDark underline hover:text-purpleDeep">Googleフォームを別タブで開く</a>
+                か、
+                <a href="mailto:creiu.group@gmail.com" class="font-bold text-cyanDark underline hover:text-purpleDeep">メールでお問い合わせください</a>。
+            </p>
         </div>
     </section>
 
@@ -889,13 +830,6 @@
 
     <!-- 安全・非ブロック型 JavaScript -->
     <script>
-        // ============================================================
-        // Googleフォーム連携設定
-        // Googleフォームを作成したら、下の "" の中に公開URLを貼り付けてください。
-        // 例: const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/XXXX/viewform";
-        // ============================================================
-        const GOOGLE_FORM_URL = "";
-
         // トースト通知表示
         function showToast() {
             const toast = document.getElementById('copy-toast');
@@ -932,31 +866,6 @@
             if (contactSection) {
                 contactSection.scrollIntoView({ behavior: 'smooth' });
             }
-        }
-
-        // お問い合わせ種別を自動選択
-        function selectInquiryType(type) {
-            const select = document.getElementById('inquiry-type');
-            if (select) select.value = type;
-        }
-
-        // Googleフォームを開く
-        function openGoogleForm() {
-            const notice = document.getElementById('google-form-notice');
-            if (GOOGLE_FORM_URL && GOOGLE_FORM_URL.trim() !== '') {
-                if (notice) notice.classList.add('hidden');
-                window.open(GOOGLE_FORM_URL.trim(), '_blank', 'noopener,noreferrer');
-            } else if (notice) {
-                notice.classList.remove('hidden');
-            }
-        }
-
-        // フォームを初期状態に戻す
-        function resetContactForm() {
-            const contactForm = document.getElementById('contact-form');
-            const formSuccess = document.getElementById('form-success');
-            if (formSuccess) formSuccess.classList.add('hidden');
-            if (contactForm) contactForm.classList.remove('hidden');
         }
 
         // 詳細モーダル開閉
@@ -1016,42 +925,7 @@
                 });
             }
 
-            // 4. 安全なお問い合わせフォーム処理（外部fetchを使わず即時mailtoリンク生成）
-            const contactForm = document.getElementById('contact-form');
-            const formSuccess = document.getElementById('form-success');
-            const mailtoBtn = document.getElementById('mailto-launch-btn');
-            if (contactForm && formSuccess) {
-                contactForm.addEventListener('submit', (e) => {
-                    e.preventDefault();
-                    const typeEl = document.getElementById('inquiry-type');
-                    const nameEl = document.getElementById('name');
-                    const emailEl = document.getElementById('email');
-                    const messageEl = document.getElementById('message');
-
-                    const typeVal = typeEl ? typeEl.value : 'お問い合わせ';
-                    const nameVal = nameEl ? nameEl.value.trim() : '';
-                    const emailVal = emailEl ? emailEl.value.trim() : '';
-                    const messageVal = messageEl ? messageEl.value.trim() : '';
-
-                    const subject = encodeURIComponent(`【CReIU公式サイト】${typeVal}`);
-                    const body = encodeURIComponent(
-                        `お問い合わせ種別: ${typeVal}\n` +
-                        `お名前・団体/企業名: ${nameVal}\n` +
-                        `メールアドレス: ${emailVal}\n\n` +
-                        `メッセージ内容:\n${messageVal}`
-                    );
-
-                    if (mailtoBtn) {
-                        mailtoBtn.setAttribute('href', `mailto:creiu.group@gmail.com?subject=${subject}&body=${body}`);
-                    }
-
-                    contactForm.classList.add('hidden');
-                    formSuccess.classList.remove('hidden');
-                    formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                });
-            }
-
-            // 5. スクロールプログレスバー
+            // 4. スクロールプログレスバー
             const scrollProgressBar = document.getElementById('scroll-progress-bar');
             if (scrollProgressBar) {
                 window.addEventListener('scroll', () => {
@@ -1062,7 +936,7 @@
                 }, { passive: true });
             }
 
-            // 6. スクロール連動リビール（IntersectionObserver非対応環境では常時表示）
+            // 5. スクロール連動リビール（IntersectionObserver非対応環境では常時表示）
             if ('IntersectionObserver' in window) {
                 document.body.classList.add('js-reveal-enabled');
                 const revealElements = document.querySelectorAll('.reveal');
@@ -1083,7 +957,7 @@
                 }, 1200);
             }
 
-            // 7. 軽量・安全 ヒーロー Canvas パーティクルネットワーク（try/catchで保護・最大35個）
+            // 6. 軽量・安全 ヒーロー Canvas パーティクルネットワーク（try/catchで保護・最大35個）
             try {
                 const heroSection = document.getElementById('hero-section');
                 const canvas = document.getElementById('hero-particle-canvas');
