@@ -718,6 +718,38 @@
                 </p>
             </div>
 
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                <div class="bg-cyanLight border border-cyanMain/40 p-5">
+                    <h3 class="text-sm font-bold text-purpleDeep mb-2">
+                        <i class="fa-brands fa-google text-cyanDark mr-1"></i> Googleフォーム
+                    </h3>
+                    <p class="text-xs text-textMuted leading-relaxed mb-4">
+                        フォームに必要事項を入力してお問い合わせいただけます。
+                    </p>
+                    <a href="#contact-google-form" class="inline-flex items-center justify-center w-full px-4 py-3 bg-purpleDeep hover:bg-purpleHover text-white text-xs font-bold transition-colors">
+                        Googleフォームから送信する
+                    </a>
+                </div>
+                <div class="bg-bgSub border border-borderGray p-5">
+                    <h3 class="text-sm font-bold text-purpleDeep mb-2">
+                        <i class="fa-regular fa-envelope text-cyanDark mr-1"></i> メールでお問い合わせ
+                    </h3>
+                    <p class="text-xs text-textMuted leading-relaxed mb-4">
+                        <a href="mailto:creiu.group@gmail.com" class="font-bold text-cyanDark underline hover:text-purpleDeep">creiu.group@gmail.com</a>
+                        宛に直接ご連絡いただけます。
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-2">
+                        <a href="mailto:creiu.group@gmail.com" class="inline-flex items-center justify-center flex-1 px-4 py-3 bg-white hover:bg-cyanLight text-purpleDeep border border-purpleDeep text-xs font-bold transition-colors">
+                            メールを作成する
+                        </a>
+                        <button type="button" onclick="copyEmailOnly()" class="inline-flex items-center justify-center gap-2 px-4 py-3 bg-white hover:bg-cyanLight text-purpleDeep border border-borderGray text-xs font-bold transition-colors cursor-pointer">
+                            <i class="fa-regular fa-copy"></i> アドレスをコピー
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <h3 id="contact-google-form" class="text-sm font-bold text-purpleDeep mb-3">Googleフォームからのお問い合わせ</h3>
             <div class="bg-bgSub border border-borderGray p-2 sm:p-4">
                 <iframe
                     src="https://docs.google.com/forms/d/e/1FAIpQLSfxuasWzaYHVkHJIHj82xO0tN9QeNtUwLwthfn6KAGmgE9Tug/viewform?embedded=true"
@@ -730,8 +762,7 @@
             <p class="mt-4 text-center text-xs text-textMuted">
                 フォームが表示されない場合は
                 <a href="https://docs.google.com/forms/d/e/1FAIpQLSfxuasWzaYHVkHJIHj82xO0tN9QeNtUwLwthfn6KAGmgE9Tug/viewform" target="_blank" rel="noopener noreferrer" class="font-bold text-cyanDark underline hover:text-purpleDeep">Googleフォームを別タブで開く</a>
-                か、
-                <a href="mailto:creiu.group@gmail.com" class="font-bold text-cyanDark underline hover:text-purpleDeep">メールでお問い合わせください</a>。
+                か、上のメール窓口をご利用ください。
             </p>
         </div>
     </section>
